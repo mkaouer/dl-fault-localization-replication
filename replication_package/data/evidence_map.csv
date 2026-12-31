@@ -1,0 +1,32 @@
+id,location,evidence
+S1,neuron/weight,spectrum
+S2,preprocessing,static rules
+S2,preprocessing,telemetry
+S2,architecture/layer,static rules
+S2,architecture/layer,telemetry
+S2,configuration,static rules
+S2,configuration,telemetry
+S3,architecture/layer,telemetry
+S4,architecture/layer,static rules
+S5,neuron/weight,spectrum
+S6,architecture/layer,telemetry
+S6,architecture/layer,learned
+S6,configuration,telemetry
+S6,configuration,learned
+S6,source statement,telemetry
+S6,source statement,learned
+S7,architecture/layer,telemetry
+S8,architecture/layer,mutation
+S9,data,mutation
+S9,data,learned
+S12,neuron/weight,spectrum
+S13,architecture/layer,mutation
+S13,architecture/layer,learned
+S14,architecture/layer,LLM
+S15,architecture/layer,mutation
+S16,source statement,mutation
+S17,neuron/weight,verification
+S18,architecture/layer,telemetry
+S18,architecture/layer,learned
+S20,neuron/weight,spectrum
+S21,architecture/layer,spectrum
